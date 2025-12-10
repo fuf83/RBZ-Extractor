@@ -1,5 +1,7 @@
-unpack_rbz.exe
+extract_rbz_py.bat
 extract_rbz2.bat
 extract_rbz_exe.bat
 config.json
 1.txt
+README_py.md
+unpack_rbz.py
